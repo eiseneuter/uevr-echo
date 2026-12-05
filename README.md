@@ -2,6 +2,8 @@
 
 A hand-built [UEVR](https://github.com/praydog/UEVR) profile that makes ECHO playable in VR, tested in play.
 
+![ECHO in VR: pistol in hand in the palace hall](images/echo-1.jpg)
+
 - Aiming and on-screen displays rearranged for VR
 - The weapon is aimed with the right controller
 - Hologram display fixed in front of the body
