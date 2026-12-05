@@ -1,0 +1,8 @@
+{
+    "first_person": true,
+    "head_bob": false,
+    "hud_steady": true,
+    "stick_deadzone": 0.2,
+    "turn_anim_speed": 3.0,
+    "turn_speed": 120.0
+}
